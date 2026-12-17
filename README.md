@@ -1,0 +1,43 @@
+<img width="100%" src="./assets/cyberpunk-ai-banner.svg" alt="Cyberpunk AI Banner" />
+
+<p align="left">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00F5FF&center=false&vCenter=true&width=900&lines=I+was+a+%5B+BSIT+%5D+Network+Tech+Specialist!+%F0%9F%8E%93;I+am+an+%5B+AWS+%5D+Cloud+Security+Grad!+%E2%98%81%EF%B8%8F;I+won+the+%5B+CHAMP+%5D+Agentic+AI+Hackathon!+%F0%9F%8F%86" alt="Typing intro" />
+  </a>
+</p>
+
+---
+
+BS Information Technology student (Network Technology specialization) from Batangas, Philippines.  
+I build practical, high-impact solutions across software engineering, networking, and AI.
+
+- 📍 Manila, Philippines
+- 📧 [perezvincent100@gmail.com](mailto:perezvincent100@gmail.com)
+- 💼 [linkedin.com/in/vincentperezzz](https://linkedin.com/in/vincentperezzz)
+- 🌱 Currently learning: Quantum Computing, Cloud Security, and AI Engineering
+
+---
+
+### 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,ts,tailwind,flutter,dart,django,python,postgres,mysql,firebase,docker,git,github,vscode,figma,tensorflow&theme=dark&perline=8" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/RESTful_API-0a0f24?style=for-the-badge&labelColor=111633&color=1d2757" />
+  <img src="https://img.shields.io/badge/Django_ORM-0a0f24?style=for-the-badge&labelColor=111633&color=1d2757" />
+  <img src="https://img.shields.io/badge/Network_Administration-0a0f24?style=for-the-badge&labelColor=111633&color=1d2757" />
+  <img src="https://img.shields.io/badge/LAN%2FWAN_Configuration-0a0f24?style=for-the-badge&labelColor=111633&color=1d2757" />
+  <img src="https://img.shields.io/badge/Subnetting-0a0f24?style=for-the-badge&labelColor=111633&color=1d2757" />
+  <img src="https://img.shields.io/badge/Router%2FSwitch_ACLs-0a0f24?style=for-the-badge&labelColor=111633&color=1d2757" />
+  <img src="https://img.shields.io/badge/Pandas-0a0f24?style=for-the-badge&labelColor=111633&color=1d2757" />
+  <img src="https://img.shields.io/badge/Machine_Learning_%28ML%29-0a0f24?style=for-the-badge&labelColor=111633&color=1d2757" />
+</p>
+
+---
+
+### 📊 GitHub Stats
+<p>
+  <img src="./assets/github-stats.svg" width="100%" alt="Vincent Perez GitHub stats" />
+</p>
