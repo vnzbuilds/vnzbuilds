@@ -212,7 +212,21 @@ def fetch_stats(token: str, today: date) -> dict[str, Any]:
                 day_counts[day["date"]] = day["contributionCount"]
         meta = data
 
-    repos = rest(token, f"/users/{USERNAME}/repos?per_page=100&type=owner")
+    repos: list[dict[str, Any]] = []
+    try:
+        viewer = rest(token, "/user")
+        if viewer.get("login", "").lower() == USERNAME.lower():
+            page = 1
+            while True:
+                batch = rest(token, f"/user/repos?per_page=100&affiliation=owner&page={page}")
+                repos += batch
+                if len(batch) < 100:
+                    break
+                page += 1
+    except RuntimeError:
+        repos = []
+    if not repos:
+        repos = rest(token, f"/users/{USERNAME}/repos?per_page=100&type=owner")
     owned = [repo for repo in repos if not repo.get("fork")]
     lang_bytes: dict[str, int] = defaultdict(int)
     stars = 0
@@ -246,7 +260,7 @@ def fetch_stats(token: str, today: date) -> dict[str, Any]:
         "following": meta.get("following", {}).get("totalCount", user.get("following", 0)),
         "pull_requests": meta.get("pullRequests", {}).get("totalCount", contrib_prs),
         "issues": meta.get("issues", {}).get("totalCount", contrib_issues),
-        "repos": int(user.get("public_repos") or len(owned)),
+        "repos": len(owned),
         "owned": len(owned),
         "stars": stars,
         "commits": commits,
