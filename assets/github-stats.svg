@@ -75,21 +75,21 @@
     <rect x="765" y="78" width="235" height="108" rx="6" fill="#110025" stroke="#7c4dff" stroke-opacity=".45"/>
     <rect x="765" y="78" width="235" height="3" fill="#00f5ff" opacity=".85"/>
     <text x="783" y="108" font-family="'Courier New',Courier,monospace" font-size="12" font-weight="700" fill="#ff3dd1">REPOS</text>
-    <text x="783" y="148" font-family="'Courier New',Courier,monospace" font-size="32" font-weight="900" fill="#00f5ff" filter="url(#glow)">1</text>
+    <text x="783" y="148" font-family="'Courier New',Courier,monospace" font-size="32" font-weight="900" fill="#00f5ff" filter="url(#glow)">46</text>
     <text x="783" y="170" font-family="'Courier New',Courier,monospace" font-size="11" fill="#8a7ab8">0 STARS</text>
   </g>
   <g>
     <rect x="1012" y="78" width="235" height="108" rx="6" fill="#110025" stroke="#7c4dff" stroke-opacity=".45"/>
     <rect x="1012" y="78" width="235" height="3" fill="#00f5ff" opacity=".85"/>
     <text x="1030" y="108" font-family="'Courier New',Courier,monospace" font-size="12" font-weight="700" fill="#ff3dd1">STREAK</text>
-    <text x="1030" y="148" font-family="'Courier New',Courier,monospace" font-size="32" font-weight="900" fill="#00f5ff" filter="url(#glow)">1D</text>
+    <text x="1030" y="148" font-family="'Courier New',Courier,monospace" font-size="32" font-weight="900" fill="#00f5ff" filter="url(#glow)">0D</text>
     <text x="1030" y="170" font-family="'Courier New',Courier,monospace" font-size="11" fill="#8a7ab8">BEST 1D</text>
   </g>
 
   <rect x="24" y="202" width="512" height="186" rx="6" fill="#110025" stroke="#7c4dff" stroke-opacity=".45"/>
   <rect x="24" y="202" width="512" height="3" fill="#ff3dd1" opacity=".8"/>
   <text x="42" y="226" font-family="'Courier New',Courier,monospace" font-size="13" font-weight="700" fill="#00f5ff">TOP LANGUAGES</text>
-  <text x="48" y="254" font-family="'Courier New',Courier,monospace" font-size="12" font-weight="700" fill="#c8b8ff">PYTHON</text><rect x="168" y="243" width="340" height="10" rx="2" fill="#1a0036"/><rect x="168" y="243" width="340" height="10" rx="2" fill="#00f5ff" filter="url(#glow)"/>
+  <text x="48" y="254" font-family="'Courier New',Courier,monospace" font-size="12" font-weight="700" fill="#c8b8ff">PYTHON</text><rect x="168" y="243" width="340" height="10" rx="2" fill="#1a0036"/><rect x="168" y="243" width="340" height="10" rx="2" fill="#00f5ff" filter="url(#glow)"/><text x="48" y="276" font-family="'Courier New',Courier,monospace" font-size="12" font-weight="700" fill="#c8b8ff">TYPESCRIPT</text><rect x="168" y="265" width="340" height="10" rx="2" fill="#1a0036"/><rect x="168" y="265" width="225" height="10" rx="2" fill="#ff3dd1" filter="url(#glow)"/><text x="48" y="298" font-family="'Courier New',Courier,monospace" font-size="12" font-weight="700" fill="#c8b8ff">JAVASCRIPT</text><rect x="168" y="287" width="340" height="10" rx="2" fill="#1a0036"/><rect x="168" y="287" width="91" height="10" rx="2" fill="#7c4dff" filter="url(#glow)"/><text x="48" y="320" font-family="'Courier New',Courier,monospace" font-size="12" font-weight="700" fill="#c8b8ff">DART</text><rect x="168" y="309" width="340" height="10" rx="2" fill="#1a0036"/><rect x="168" y="309" width="25" height="10" rx="2" fill="#ffe87a" filter="url(#glow)"/><text x="48" y="342" font-family="'Courier New',Courier,monospace" font-size="12" font-weight="700" fill="#c8b8ff">C++</text><rect x="168" y="331" width="340" height="10" rx="2" fill="#1a0036"/><rect x="168" y="331" width="8" height="10" rx="2" fill="#44ff88" filter="url(#glow)"/><text x="48" y="364" font-family="'Courier New',Courier,monospace" font-size="12" font-weight="700" fill="#c8b8ff">C#</text><rect x="168" y="353" width="340" height="10" rx="2" fill="#1a0036"/><rect x="168" y="353" width="8" height="10" rx="2" fill="#ffcc00" filter="url(#glow)"/>
 
   <rect x="548" y="202" width="708" height="186" rx="6" fill="#110025" stroke="#7c4dff" stroke-opacity=".45"/>
   <rect x="548" y="202" width="708" height="3" fill="#7c4dff" opacity=".9"/>
@@ -110,7 +110,7 @@
   <line x1="0" y1="404" x2="1280" y2="404" stroke="#00f5ff" stroke-width="1" stroke-opacity=".28"/>
   <line x1="0" y1="407" x2="1280" y2="407" stroke="#ff3dd1" stroke-width=".75" stroke-opacity=".18"/>
   <rect x="0" y="410" width="1280" height="20" fill="#1c003e"/>
-  <text x="28" y="424" font-family="'Courier New',Courier,monospace" font-size="11" fill="#8a7ab8">FOLLOWERS 0   FOLLOWING 1   SINCE 2022   PUBLIC SIGNAL   UPDATED 2026-12-18</text>
+  <text x="28" y="424" font-family="'Courier New',Courier,monospace" font-size="11" fill="#8a7ab8">FOLLOWERS 0   FOLLOWING 1   SINCE 2022   PUBLIC SIGNAL   UPDATED 2026-12-19</text>
 
   <rect x="0" y="0" width="1280" height="2" fill="#ffffff" opacity=".07" clip-path="url(#mainClip)">
     <animateTransform attributeName="transform" type="translate" values="0,-2;0,432" dur="8s" repeatCount="indefinite" calcMode="linear"/>
